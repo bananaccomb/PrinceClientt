@@ -12,6 +12,7 @@ import dev.princeclient.module.impl.PingHudModule;
 import dev.princeclient.module.impl.PotionHudModule;
 import dev.princeclient.module.impl.SpeedHudModule;
 import dev.princeclient.module.impl.TargetInfoModule;
+import dev.princeclient.module.impl.TotemCounterModule;
 
 public final class ModuleRegistry {
     private ModuleRegistry() {}
@@ -88,6 +89,7 @@ public final class ModuleRegistry {
         manager.register(new WorldInfoHudModule());
         manager.register(new HeldItemHudModule());
         manager.register(new BiomeHudModule());
+        manager.register(new TotemCounterModule());
         add(manager, "Click Pulse", ModuleCategory.RENDER);
         add(manager, "Item Physic", ModuleCategory.RENDER);
         add(manager, "Line Glyphs", ModuleCategory.RENDER);
