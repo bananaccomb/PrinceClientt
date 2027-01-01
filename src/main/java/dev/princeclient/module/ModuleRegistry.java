@@ -3,6 +3,7 @@ package dev.princeclient.module;
 import dev.princeclient.module.impl.ArmorHudModule;
 import dev.princeclient.module.impl.WorldInfoHudModule;
 import dev.princeclient.module.impl.HeldItemHudModule;
+import dev.princeclient.module.impl.HungerHudModule;
 import dev.princeclient.module.impl.BiomeHudModule;
 import dev.princeclient.module.impl.DurabilityAlertModule;
 import dev.princeclient.module.impl.FullbrightModule;
@@ -94,6 +95,7 @@ public final class ModuleRegistry {
         manager.register(new TotemCounterModule());
         manager.register(new LightLevelHudModule());
         manager.register(new DurabilityAlertModule());
+        manager.register(new HungerHudModule());
         add(manager, "Click Pulse", ModuleCategory.RENDER);
         add(manager, "Item Physic", ModuleCategory.RENDER);
         add(manager, "Line Glyphs", ModuleCategory.RENDER);
