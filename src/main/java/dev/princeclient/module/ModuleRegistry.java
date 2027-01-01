@@ -1,0 +1,87 @@
+
+package dev.princeclient.module;
+
+public final class ModuleRegistry {
+
+    private ModuleRegistry() {}
+
+    public static void registerAll(ModuleManager manager) {
+
+        // VISUALS
+        add(manager, "3D UI", ModuleCategory.VISUALS);
+        add(manager, "Ambient Particles", ModuleCategory.VISUALS);
+        add(manager, "Astral Weapon Trails", ModuleCategory.VISUALS);
+        add(manager, "Crystal View", ModuleCategory.VISUALS);
+        add(manager, "EchoHand", ModuleCategory.VISUALS);
+        add(manager, "Flame Hands", ModuleCategory.VISUALS);
+        add(manager, "Fog", ModuleCategory.VISUALS);
+        add(manager, "Hand Chams", ModuleCategory.VISUALS);
+        add(manager, "Hide Armour", ModuleCategory.VISUALS);
+        add(manager, "Motion Blur", ModuleCategory.VISUALS);
+        add(manager, "Pearl Particles", ModuleCategory.VISUALS);
+        add(manager, "Player Trail", ModuleCategory.VISUALS);
+        add(manager, "ViewModel", ModuleCategory.VISUALS);
+        add(manager, "Sword Models", ModuleCategory.VISUALS);
+
+        // COMBAT EFFECTS
+        add(manager, "Hit Sounds", ModuleCategory.COMBAT);
+        add(manager, "HitFX", ModuleCategory.COMBAT);
+        add(manager, "JumpFX", ModuleCategory.COMBAT);
+        add(manager, "KillFX", ModuleCategory.COMBAT);
+        add(manager, "TargetAura", ModuleCategory.COMBAT);
+        add(manager, "Totem Pop Effect", ModuleCategory.COMBAT);
+
+        // ANIMATIONS
+        add(manager, "Animations", ModuleCategory.ANIMATIONS);
+        add(manager, "Emotes", ModuleCategory.ANIMATIONS);
+        add(manager, "GUI Animation", ModuleCategory.ANIMATIONS);
+        add(manager, "Idle Emote", ModuleCategory.ANIMATIONS);
+        add(manager, "Old Hitting", ModuleCategory.ANIMATIONS);
+        add(manager, "Walk Style", ModuleCategory.ANIMATIONS);
+
+        // COSMETICS
+        add(manager, "Capes", ModuleCategory.COSMETICS);
+        add(manager, "China Hat", ModuleCategory.COSMETICS);
+        add(manager, "Cosmetic Sharing", ModuleCategory.COSMETICS);
+        add(manager, "Crypto Pets", ModuleCategory.COSMETICS);
+        add(manager, "Pets", ModuleCategory.COSMETICS);
+        add(manager, "Player Model", ModuleCategory.COSMETICS);
+        add(manager, "Skin Changer", ModuleCategory.COSMETICS);
+        add(manager, "Totem Skins", ModuleCategory.COSMETICS);
+        add(manager, "Wings", ModuleCategory.COSMETICS);
+
+        // WORLD
+        add(manager, "Celestial Weather", ModuleCategory.WORLD);
+        add(manager, "CustomSky", ModuleCategory.WORLD);
+        add(manager, "Dark Ground", ModuleCategory.WORLD);
+        add(manager, "Realistic Water", ModuleCategory.WORLD);
+        add(manager, "Snow Ground", ModuleCategory.WORLD);
+        add(manager, "TimeChanger", ModuleCategory.WORLD);
+        add(manager, "Waving Foliage", ModuleCategory.WORLD);
+        add(manager, "Wet Ground", ModuleCategory.WORLD);
+        add(manager, "WorldColor", ModuleCategory.WORLD);
+        add(manager, "World Menu", ModuleCategory.WORLD);
+
+        // RENDER
+        add(manager, "Click Pulse", ModuleCategory.RENDER);
+        add(manager, "Item Physic", ModuleCategory.RENDER);
+        add(manager, "Line Glyphs", ModuleCategory.RENDER);
+        add(manager, "SelfVisuals", ModuleCategory.RENDER);
+        add(manager, "Sky Shader", ModuleCategory.RENDER);
+
+        // MISC
+        add(manager, "No Block Rotation", ModuleCategory.MISC);
+        add(manager, "WorldLyrics", ModuleCategory.MISC);
+        add(manager, "Yart", ModuleCategory.MISC);
+    }
+
+    private static void add(
+            ModuleManager manager,
+            String name,
+            ModuleCategory category
+    ) {
+        manager.register(
+            new FeatureModule(name, "Prince Client feature", category)
+        );
+    }
+}
