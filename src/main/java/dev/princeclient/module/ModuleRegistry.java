@@ -1,13 +1,18 @@
-
 package dev.princeclient.module;
 
-public final class ModuleRegistry {
+import dev.princeclient.module.impl.FullbrightModule;
+import dev.princeclient.module.impl.InfoHudModule;
+import dev.princeclient.module.impl.NoViewBobbingModule;
 
+public final class ModuleRegistry {
     private ModuleRegistry() {}
 
     public static void registerAll(ModuleManager manager) {
+        // VISUALS: implementados
+        manager.register(new FullbrightModule());
+        manager.register(new NoViewBobbingModule());
 
-        // VISUALS
+        // VISUALS: estrutura para implementacoes futuras
         add(manager, "3D UI", ModuleCategory.VISUALS);
         add(manager, "Ambient Particles", ModuleCategory.VISUALS);
         add(manager, "Astral Weapon Trails", ModuleCategory.VISUALS);
@@ -23,7 +28,7 @@ public final class ModuleRegistry {
         add(manager, "ViewModel", ModuleCategory.VISUALS);
         add(manager, "Sword Models", ModuleCategory.VISUALS);
 
-        // COMBAT EFFECTS
+        // EFEITOS DE COMBATE: apenas feedback visual/sonoro, sem automacao
         add(manager, "Hit Sounds", ModuleCategory.COMBAT);
         add(manager, "HitFX", ModuleCategory.COMBAT);
         add(manager, "JumpFX", ModuleCategory.COMBAT);
@@ -64,6 +69,7 @@ public final class ModuleRegistry {
         add(manager, "World Menu", ModuleCategory.WORLD);
 
         // RENDER
+        manager.register(new InfoHudModule());
         add(manager, "Click Pulse", ModuleCategory.RENDER);
         add(manager, "Item Physic", ModuleCategory.RENDER);
         add(manager, "Line Glyphs", ModuleCategory.RENDER);
@@ -76,13 +82,7 @@ public final class ModuleRegistry {
         add(manager, "Yart", ModuleCategory.MISC);
     }
 
-    private static void add(
-            ModuleManager manager,
-            String name,
-            ModuleCategory category
-    ) {
-        manager.register(
-            new FeatureModule(name, "Prince Client feature", category)
-        );
+    private static void add(ModuleManager manager, String name, ModuleCategory category) {
+        manager.register(new FeatureModule(name, "Ainda nao implementado.", category));
     }
 }
