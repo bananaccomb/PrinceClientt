@@ -15,6 +15,7 @@ import dev.princeclient.module.impl.FullbrightModule;
 import dev.princeclient.module.impl.InfoHudModule;
 import dev.princeclient.module.impl.KeystrokesHudModule;
 import dev.princeclient.module.impl.LightLevelHudModule;
+import dev.princeclient.module.impl.LowHealthAlertModule;
 import dev.princeclient.module.impl.NoViewBobbingModule;
 import dev.princeclient.module.impl.PingHudModule;
 import dev.princeclient.module.impl.PotionHudModule;
@@ -108,6 +109,7 @@ public final class ModuleRegistry {
         manager.register(new ReachHudModule());
         manager.register(new CombatItemsHudModule());
         manager.register(new CompassHudModule());
+        manager.register(new LowHealthAlertModule());
         add(manager, "Click Pulse", ModuleCategory.RENDER);
         add(manager, "Item Physic", ModuleCategory.RENDER);
         add(manager, "Line Glyphs", ModuleCategory.RENDER);
