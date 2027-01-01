@@ -1,5 +1,10 @@
 package dev.princeclient.module;
 
+import dev.princeclient.module.impl.ArrowCounterHudModule;
+import dev.princeclient.module.impl.ClockHudModule;
+import dev.princeclient.module.impl.FpsGraphHudModule;
+import dev.princeclient.module.impl.SaturationHudModule;
+import dev.princeclient.module.impl.WeatherHudModule;
 import dev.princeclient.module.impl.ArmorHudModule;
 import dev.princeclient.module.impl.WorldInfoHudModule;
 import dev.princeclient.module.impl.HeldItemHudModule;
@@ -114,6 +119,11 @@ public final class ModuleRegistry {
         manager.register(new LowHealthAlertModule());
         manager.register(new DamageFlashModule());
         manager.register(new CustomCrosshairModule());
+        manager.register(new ArrowCounterHudModule());
+        manager.register(new ClockHudModule());
+        manager.register(new FpsGraphHudModule());
+        manager.register(new SaturationHudModule());
+        manager.register(new WeatherHudModule());
         add(manager, "Click Pulse", ModuleCategory.RENDER);
         add(manager, "Item Physic", ModuleCategory.RENDER);
         add(manager, "Line Glyphs", ModuleCategory.RENDER);
