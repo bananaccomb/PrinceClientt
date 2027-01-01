@@ -5,6 +5,7 @@ import dev.princeclient.module.impl.WorldInfoHudModule;
 import dev.princeclient.module.impl.HeldItemHudModule;
 import dev.princeclient.module.impl.HungerHudModule;
 import dev.princeclient.module.impl.BiomeHudModule;
+import dev.princeclient.module.impl.BlockInfoHudModule;
 import dev.princeclient.module.impl.DurabilityAlertModule;
 import dev.princeclient.module.impl.ExperienceHudModule;
 import dev.princeclient.module.impl.EntityCounterHudModule;
@@ -100,6 +101,7 @@ public final class ModuleRegistry {
         manager.register(new HungerHudModule());
         manager.register(new ExperienceHudModule());
         manager.register(new EntityCounterHudModule());
+        manager.register(new BlockInfoHudModule());
         add(manager, "Click Pulse", ModuleCategory.RENDER);
         add(manager, "Item Physic", ModuleCategory.RENDER);
         add(manager, "Line Glyphs", ModuleCategory.RENDER);
