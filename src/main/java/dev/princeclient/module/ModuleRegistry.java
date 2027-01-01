@@ -1,6 +1,9 @@
 package dev.princeclient.module;
 
 import dev.princeclient.module.impl.ArmorHudModule;
+import dev.princeclient.module.impl.WorldInfoHudModule;
+import dev.princeclient.module.impl.HeldItemHudModule;
+import dev.princeclient.module.impl.BiomeHudModule;
 import dev.princeclient.module.impl.FullbrightModule;
 import dev.princeclient.module.impl.InfoHudModule;
 import dev.princeclient.module.impl.KeystrokesHudModule;
@@ -82,6 +85,9 @@ public final class ModuleRegistry {
         manager.register(new TargetInfoModule());
         manager.register(new SpeedHudModule());
         manager.register(new PotionHudModule());
+        manager.register(new WorldInfoHudModule());
+        manager.register(new HeldItemHudModule());
+        manager.register(new BiomeHudModule());
         add(manager, "Click Pulse", ModuleCategory.RENDER);
         add(manager, "Item Physic", ModuleCategory.RENDER);
         add(manager, "Line Glyphs", ModuleCategory.RENDER);
