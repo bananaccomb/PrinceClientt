@@ -21,7 +21,7 @@ public final class ReachHudModule extends Module {
             Entity target = hit.getEntity();
             if (target == client.player || !target.isAlive()) return;
 
-            double distance = client.player.getCameraPosVec(tickCounter.getTickDelta(true))
+            double distance = client.player.getEyePos()
                     .distanceTo(target.getBoundingBox().getCenter());
             String name = target.getName().getString();
             String distanceText = String.format("DISTANCE: %.2f blocks", distance);
