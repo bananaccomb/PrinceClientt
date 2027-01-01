@@ -7,6 +7,7 @@ import dev.princeclient.module.impl.BiomeHudModule;
 import dev.princeclient.module.impl.FullbrightModule;
 import dev.princeclient.module.impl.InfoHudModule;
 import dev.princeclient.module.impl.KeystrokesHudModule;
+import dev.princeclient.module.impl.LightLevelHudModule;
 import dev.princeclient.module.impl.NoViewBobbingModule;
 import dev.princeclient.module.impl.PingHudModule;
 import dev.princeclient.module.impl.PotionHudModule;
@@ -90,6 +91,7 @@ public final class ModuleRegistry {
         manager.register(new HeldItemHudModule());
         manager.register(new BiomeHudModule());
         manager.register(new TotemCounterModule());
+        manager.register(new LightLevelHudModule());
         add(manager, "Click Pulse", ModuleCategory.RENDER);
         add(manager, "Item Physic", ModuleCategory.RENDER);
         add(manager, "Line Glyphs", ModuleCategory.RENDER);
