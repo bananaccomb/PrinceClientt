@@ -16,6 +16,7 @@ import dev.princeclient.module.impl.LightLevelHudModule;
 import dev.princeclient.module.impl.NoViewBobbingModule;
 import dev.princeclient.module.impl.PingHudModule;
 import dev.princeclient.module.impl.PotionHudModule;
+import dev.princeclient.module.impl.ReachHudModule;
 import dev.princeclient.module.impl.SpeedHudModule;
 import dev.princeclient.module.impl.TargetInfoModule;
 import dev.princeclient.module.impl.TotemCounterModule;
@@ -102,6 +103,7 @@ public final class ModuleRegistry {
         manager.register(new ExperienceHudModule());
         manager.register(new EntityCounterHudModule());
         manager.register(new BlockInfoHudModule());
+        manager.register(new ReachHudModule());
         add(manager, "Click Pulse", ModuleCategory.RENDER);
         add(manager, "Item Physic", ModuleCategory.RENDER);
         add(manager, "Line Glyphs", ModuleCategory.RENDER);
