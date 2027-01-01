@@ -1,7 +1,9 @@
 package dev.princeclient.module;
 
+import dev.princeclient.module.impl.ArmorHudModule;
 import dev.princeclient.module.impl.FullbrightModule;
 import dev.princeclient.module.impl.InfoHudModule;
+import dev.princeclient.module.impl.KeystrokesHudModule;
 import dev.princeclient.module.impl.NoViewBobbingModule;
 
 public final class ModuleRegistry {
@@ -70,6 +72,8 @@ public final class ModuleRegistry {
 
         // RENDER
         manager.register(new InfoHudModule());
+        manager.register(new ArmorHudModule());
+        manager.register(new KeystrokesHudModule());
         add(manager, "Click Pulse", ModuleCategory.RENDER);
         add(manager, "Item Physic", ModuleCategory.RENDER);
         add(manager, "Line Glyphs", ModuleCategory.RENDER);
