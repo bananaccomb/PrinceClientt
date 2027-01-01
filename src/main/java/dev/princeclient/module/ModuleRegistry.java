@@ -42,6 +42,7 @@ public final class ModuleRegistry {
         // COSMETICS
         add(manager, "Capes", ModuleCategory.COSMETICS);
         add(manager, "China Hat", ModuleCategory.COSMETICS);
+        add(manager, "Headless Korblox", ModuleCategory.COSMETICS);
         add(manager, "Cosmetic Sharing", ModuleCategory.COSMETICS);
         add(manager, "Crypto Pets", ModuleCategory.COSMETICS);
         add(manager, "Pets", ModuleCategory.COSMETICS);
