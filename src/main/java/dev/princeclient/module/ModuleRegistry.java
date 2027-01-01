@@ -8,6 +8,7 @@ import dev.princeclient.module.impl.BiomeHudModule;
 import dev.princeclient.module.impl.BlockInfoHudModule;
 import dev.princeclient.module.impl.CombatItemsHudModule;
 import dev.princeclient.module.impl.CompassHudModule;
+import dev.princeclient.module.impl.CustomCrosshairModule;
 import dev.princeclient.module.impl.DurabilityAlertModule;
 import dev.princeclient.module.impl.DamageFlashModule;
 import dev.princeclient.module.impl.ExperienceHudModule;
@@ -112,6 +113,7 @@ public final class ModuleRegistry {
         manager.register(new CompassHudModule());
         manager.register(new LowHealthAlertModule());
         manager.register(new DamageFlashModule());
+        manager.register(new CustomCrosshairModule());
         add(manager, "Click Pulse", ModuleCategory.RENDER);
         add(manager, "Item Physic", ModuleCategory.RENDER);
         add(manager, "Line Glyphs", ModuleCategory.RENDER);
