@@ -9,6 +9,7 @@ import dev.princeclient.module.impl.BlockInfoHudModule;
 import dev.princeclient.module.impl.CombatItemsHudModule;
 import dev.princeclient.module.impl.CompassHudModule;
 import dev.princeclient.module.impl.DurabilityAlertModule;
+import dev.princeclient.module.impl.DamageFlashModule;
 import dev.princeclient.module.impl.ExperienceHudModule;
 import dev.princeclient.module.impl.EntityCounterHudModule;
 import dev.princeclient.module.impl.FullbrightModule;
@@ -110,6 +111,7 @@ public final class ModuleRegistry {
         manager.register(new CombatItemsHudModule());
         manager.register(new CompassHudModule());
         manager.register(new LowHealthAlertModule());
+        manager.register(new DamageFlashModule());
         add(manager, "Click Pulse", ModuleCategory.RENDER);
         add(manager, "Item Physic", ModuleCategory.RENDER);
         add(manager, "Line Glyphs", ModuleCategory.RENDER);
