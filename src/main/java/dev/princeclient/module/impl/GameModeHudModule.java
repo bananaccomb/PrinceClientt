@@ -12,7 +12,7 @@ public final class GameModeHudModule extends Module {
             if (!isEnabled()) return;
             MinecraftClient client = MinecraftClient.getInstance();
             if (client.player == null || client.interactionManager == null) return;
-            String label = "GAMEMODE: " + client.interactionManager.getCurrentGameMode().getName().getString().toUpperCase();
+            String label = "GAMEMODE: " + client.interactionManager.getCurrentGameMode().getName().toUpperCase();
             int width = client.textRenderer.getWidth(label);
             int x = 8, y = 190;
             context.fill(x - 4, y - 4, x + width + 4, y + 14, 0xAA0D0B14);
